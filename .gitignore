@@ -1,0 +1,4 @@
+venv
+venv_gui
+*.pyc
+__pycache__
